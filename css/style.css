@@ -487,3 +487,23 @@ a {
         text-align: center;
     }
 }
+/* WHATSAPP BUTTON */
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.button-whatsapp {
+    background: #25D366;
+    color: #ffffff;
+}
+
+.button-whatsapp:hover {
+    background: #128C7E;
+    color: #ffffff;
+    transform: translateY(-2px);
+}

@@ -1,2 +1,0 @@
-# sizova
-company

@@ -516,3 +516,19 @@ a {
     color: #ffffff;
     transform: translateY(-2px);
 }
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 180px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+@media (max-width: 600px) {
+    .logo-img {
+        width: 140px;
+    }
+}
